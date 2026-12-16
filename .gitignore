@@ -1,0 +1,7 @@
+# appunti di lavoro: non fanno parte del kit
+lavoro/
+# il gioco costruito dentro lo stampo si rifà con strumenti/costruisci.py;
+# la copia da provare subito è in esempio/
+stampo/*.html
+node_modules/
+__pycache__/
